@@ -76,7 +76,9 @@ header h1 {
     font-size: 1.8rem;
 }
 
-nav ul {
+/* Navegación propia: compatible con Bootstrap */
+
+header nav ul {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -85,19 +87,26 @@ nav ul {
     list-style: none;
 }
 
-nav a {
+header nav a {
     display: inline-block;
     color: #F4F4F8;
     text-decoration: none;
     font-size: 1rem;
     padding: 8px 10px;
     border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
 }
 
-nav a:hover,
-nav a:focus {
+header nav a:hover,
+header nav a:focus {
     background-color: #6C63FF;
     color: #FFFFFF;
+}
+
+header nav a:active {
+    background-color: #E0B44C;
+    color: #171A2E;
+    transform: scale(0.96);
 }
 
 /* =========================
@@ -146,11 +155,12 @@ figure img {
     display: block;
     margin: 0 auto;
     border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-figcaption {
-    margin-top: 8px;
-    font-size: 0.95rem;
+figure img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(23, 26, 46, 0.18);
 }
 
 /* =========================
@@ -238,6 +248,60 @@ figcaption {
 }
 
 /* =========================
+   COMPONENTES BOOTSTRAP
+   ========================= */
+
+/* Tarjetas de productos */
+
+.tarjeta-producto {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(23, 26, 46, 0.16);
+}
+
+/* Botones */
+
+.btn {
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:focus {
+    box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.35);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+/* Carruseles */
+
+.carousel {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.carousel .carousel-control-prev,
+.carousel .carousel-control-next {
+    transition: opacity 0.3s ease;
+}
+
+.carousel .carousel-indicators button {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.carousel .carousel-indicators button:focus {
+    outline: 2px solid #E0B44C;
+    outline-offset: 3px;
+}
+
+/* =========================
    PIE DE PÁGINA
    ========================= */
 
@@ -250,6 +314,17 @@ footer {
 
 footer a {
     color: #E0B44C;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+footer a:hover,
+footer a:focus {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+footer a:active {
+    color: #6C63FF;
 }
 
 footer nav {
@@ -280,11 +355,11 @@ footer nav {
         font-size: 2rem;
     }
 
-    nav ul {
+    header nav ul {
         gap: 12px;
     }
 
-    nav a {
+    header nav a {
         font-size: 1.1rem;
         padding: 10px 12px;
     }
