@@ -1,53 +1,69 @@
-# TIENDA DE TCG DE SOPITAX
+TIENDA DE TCG DE SOPITAX – ENTREGA 5
 
-## Descripción del proyecto
+Descripción del proyecto
 
-Este proyecto consiste en el desarrollo de un sitio web para una tienda de Trading Card Games (TCG), llamada **Tienda de TCG de Sopitax**.
+Desarrollo de un sitio web para una tienda ficticia especializada en Trading Card Games (TCG), con temática de Yu-Gi-Oh!, como parte del proyecto integrador del curso de Desarrollo Web.
 
-El sitio presenta información sobre la tienda, su historia, los productos disponibles, las categorías y los medios de contacto. También incluye una sección de preguntas frecuentes para facilitar la navegación de los usuarios.
+En esta quinta entrega se incorporó el framework Bootstrap 5.3, manteniendo la estructura y los estilos desarrollados en las entregas anteriores.
 
-## Objetivo de la Entrega 3
+Tecnologías utilizadas
 
-En esta entrega se trabaja sobre la distribución y organización de los elementos del sitio web mediante **Flexbox y propiedades de espaciado en CSS**.
+HTML5.
 
-Se busca mejorar la presentación visual, la alineación de los componentes y la adaptación del diseño a diferentes tamaños de pantalla.
+CSS3.
 
-## Tecnologías utilizadas
+Bootstrap 5.3.8.
 
-- HTML5: estructura y contenido de las páginas.
-- CSS3: estilos, diseño y organización de los elementos.
-- Flexbox: distribución y alineación de los componentes.
-- Bootstrap 5: recursos de diseño y estilos complementarios.
-- Google Fonts: tipografía Abel.
-- GitHub: alojamiento y control de versiones del proyecto.
+Bootstrap Icons (si corresponde).
 
-## Estructura del proyecto
+Google Fonts (tipografía Abel).
 
-```text
-Tienda-de-Sopitax-ENTREGA-3/
-│
-├── index.html
-│
-├── pages/
-│   ├── contacto.html
-│   ├── faq.html
-│   ├── historia.html
-│   └── productos.html
-│
-├── styles/
-│   └── styles.css
-│
-├── assets/
-│   ├── faq.jpg
-│   ├── historia.jpg
-│   ├── logo.jpg
-│   ├── productos.jpg
-│   └── telefijo.jpg
-│
-└── README.md
-```
+GitHub Pages para la publicación del sitio.
 
-## Trabajos realizados en esta entrega
+Estructura del proyecto
 
-- Incorporación de un reset universal mediante el selector `*`.
-- Implementación de Flexbox en la barra de navegación.
+index.html: página principal.
+
+pages/historia.html: historia de la tienda.
+
+pages/productos.html: productos y categorías.
+
+pages/contacto.html: información de contacto.
+
+pages/faq.html: preguntas frecuentes.
+
+styles/styles.css: hoja de estilos personalizada.
+
+assets/: imágenes y recursos gráficos.
+
+Implementaciones de la Entrega 5
+
+Integración de Bootstrap mediante CDN en las cinco páginas HTML.
+
+Incorporación de una navbar responsive de Bootstrap en todas las páginas.
+
+Implementación de componentes Bootstrap, incluyendo carruseles y tarjetas.
+
+Incorporación de estados interactivos :hover, :focus y :active.
+
+Aplicación de transiciones CSS (transition) en elementos interactivos.
+
+Conservación de la estructura de diseño mediante CSS Grid y Flexbox.
+
+Mantenimiento del enfoque responsive y Mobile First.
+
+Publicación
+
+El sitio web se encuentra publicado mediante GitHub Pages:
+
+https://santiagocatalanprogramando.github.io/Tienda-de-Sopitax-ENTREGA-5/
+
+Repositorio
+
+https://github.com/SantiagoCatalanPROGRAMANDO/Tienda-de-Sopitax-ENTREGA-5
+
+Autor
+
+Santiago Daniel Catalán
+
+Proyecto académico – Desarrollo Web.
